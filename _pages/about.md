@@ -63,6 +63,8 @@ Synthetic and Systems Biotechnology*
 \* indicates equal contribution.
 
 ## Social Service
+- Instructor:
+  - Fundamentals of C Programming, 2025-2026.
 
 - TA: 
   - Natural Language Processing, 2021-2025.
@@ -70,9 +72,9 @@ Synthetic and Systems Biotechnology*
   - [Large Model Open Class (OpenBMB x THUNLP)](https://www.bilibili.com/video/BV1pf421z757/?vd_source=342c67908621137988e48dd89f1a3cd4), 2022-2024.
 
 ## Awards
+- Second Prize for Natural Science, Ministry of Education Award for Outstanding Achievements. 2025.
 
 ### PhD
-
 - Outstanding graduates of Department of Computer Science. 2025.
 - Outstanding Paper Award of Tsinghua Science and Technology. 2024.
 
