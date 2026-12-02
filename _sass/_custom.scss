@@ -1,0 +1,135 @@
+
+/* Language switch */
+.language-switch {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 0 0 24px;
+}
+
+.lang-btn {
+  border: 1px solid #d8dee9;
+  background: #fff;
+  color: #344054;
+  padding: 7px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.lang-btn.active {
+  background: #193b66;
+  color: #fff;
+  border-color: #193b66;
+}
+
+/* Research cards */
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.research-card {
+  background: #f6f8fb;
+  border: 1px solid #e8edf3;
+  border-radius: 9px;
+  padding: 20px;
+  font-size: 0.9em;
+  line-height: 1.65;
+}
+
+.research-card h3 {
+  color: #193b66;
+  margin-top: 0;
+  font-size: 1.12em;
+}
+
+/* Award highlight */
+.award-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #f6f8fb;
+  border-left: 4px solid #c59b45;
+  border-radius: 6px;
+  padding: 22px;
+  margin: 18px 0;
+}
+
+.award-year {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: #193b66;
+  min-width: 65px;
+}
+
+.award-feature h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.award-feature p {
+  margin-bottom: 0;
+  color: #667085;
+}
+
+/* Publication cards */
+.publication-card {
+  border: 1px solid #e5eaf0;
+  border-radius: 9px;
+  padding: 20px 22px;
+  margin: 16px 0;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.publication-card:hover {
+  box-shadow: 0 5px 18px rgba(20, 45, 75, 0.08);
+  transform: translateY(-2px);
+}
+
+.publication-card h3 {
+  font-size: 1.08em;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.publication-card h3 a {
+  color: #193b66;
+  text-decoration: none;
+}
+
+.publication-card h3 a:hover {
+  color: #3975b9;
+}
+
+.publication-card p {
+  color: #667085;
+  font-size: 0.9em;
+  margin-bottom: 0;
+}
+
+.pub-tag {
+  color: #47739e;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .award-feature {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .publication-card {
+    padding: 16px;
+  }
+}
