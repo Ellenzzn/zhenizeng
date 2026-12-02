@@ -8,13 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-<div class="language-switch">
-  <button class="lang-btn active" onclick="switchLang('en')">English</button>
-  <button class="lang-btn" onclick="switchLang('zh')">中文</button>
-</div>
-
-<div id="content-en" class="lang-content">
-
 # Zheni Zeng
 
 **Assistant Professor**
@@ -76,9 +69,7 @@ See [Teaching](/teaching/) for more information.
 
 [zengzn@nju.edu.cn](mailto:zengzn@nju.edu.cn) · [Google Scholar](https://scholar.google.com/citations?user=CM3VSeQAAAAJ&hl=en) · [GitHub](https://github.com/Ellenzzn)
 
-</div>
 
-<div id="content-zh" class="lang-content" style="display:none;">
 # 曾哲妮
 
 **助理教授**
@@ -140,28 +131,5 @@ C语言程序设计基础 · 南京大学 · 2025–2026年
 
 [zengzn@nju.edu.cn](mailto:zengzn@nju.edu.cn) · [Google Scholar](https://scholar.google.com/citations?user=CM3VSeQAAAAJ&hl=en) · [GitHub](https://github.com/Ellenzzn)
 
-<script>
-function switchLang(lang) {
-  document.querySelectorAll('.lang-content').forEach(function(el) {
-    el.style.display = 'none';
-  });
-  document.querySelectorAll('.lang-btn').forEach(function(el) {
-    el.classList.remove('active');
-  });
-  document.getElementById('content-' + lang).style.display = 'block';
-  document.querySelectorAll('.lang-btn').forEach(function(el) {
-    if (el.textContent.trim() === (lang === 'en' ? 'English' : '中文')) {
-      el.classList.add('active');
-    }
-  });
-  try { localStorage.setItem('preferred-language', lang); } catch(e) {}
-}
-document.addEventListener('DOMContentLoaded', function() {
-  try {
-    var lang = localStorage.getItem('preferred-language');
-    if (lang === 'zh') switchLang('zh');
-  } catch(e) {}
-});
-</script>
 
 
