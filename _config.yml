@@ -79,12 +79,14 @@ analytics:
 
 
 # Site Author
+
+  
 author:
   name             : "Zheni Zeng"
   avatar           : "photozzn.jpeg"
-  bio              : "Assistant Professor @ NJU"
+  bio              : "Assistant Professor | AI for Science"
   location         : "Suzhou, China"
-  employer         :
+  employer         : "Nanjing University"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=CM3VSeQAAAAJ&hl=zh-CN&oi=ao"
   email            : "zengzn@nju.edu.cn"
