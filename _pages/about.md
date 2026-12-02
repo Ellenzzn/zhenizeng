@@ -1,89 +1,303 @@
+
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
+title: "Home"
+excerpt: "Zheni Zeng - Academic Homepage"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an assistant professor at the [School of Intelligent Science and Technology, Nanjing University](https://is.nju.edu.cn/). From 2020 to 2025, I studied at [THUNLP](https://nlp.csai.tsinghua.edu.cn/), and obtained Ph.D. in Engineering from the [Deparment of Computer Science and Technology](http://www.cs.tsinghua.edu.cn/), Tsinghua University.
+<div class="language-switch">
+  <button class="lang-btn active" onclick="switchLang('en')">English</button>
+  <button class="lang-btn" onclick="switchLang('zh')">中文</button>
+</div>
 
-My research interest currently includes AI for Science and Large Language Models. If you are interested in applying for **27 Fall Master & PhD**, please contact me via e-mail. I look forward to exploring the application of large models in scientific scenarios with you.
+<div id="content-en" class="lang-content">
 
+# Zheni Zeng
 
-## Main Publications
-### 2026
-* Xinyu Xiao, Yunfei Li, **Zheni Zeng**†, Yukun Yan, Zhiyuan Liu, Zhenghao Liu, Yujia Xiang, Zhenbang Ye, Jianming Ying, Yang Li, Linhai Xie, Fuchu He. [SciCore-Omics: a tri-modal foundation model unifying histology, spatial transcriptomics and language for spatial biology](https://www.biorxiv.org/content/10.64898/2026.05.30.728937v2.abstract). *Biorxiv Pre-print*
-* Yuxuan Chen, Changwei Lv, Yunduo Xiao, Zhongjing Du, Daquan Zhou, Yukun Yan, **Zheni Zeng**†, Zhiyuan Liu. [SciCore-Mol: Augmenting Large Language Models with Pluggable Molecular Cognition Modules](https://arxiv.org/abs/2605.22287). *Arxiv Pre-print*
-* Haoran Liu, **Zheni Zeng**†, Yukun Yan, Yuxuan Chen, Yunduo Xiao. [DrugR: Optimizing Molecular Drugs through LLM-based Explicit Reasoning](https://arxiv.org/abs/2602.08213). *Arxiv Pre-print*
-* Maotian Ma\*, **Zheni Zeng**\*†, Zhenghao Liu, Yukun Yan†. [Scientific Knowledge-driven Decoding Constraints Improving the Reliability of LLMs](https://arxiv.org/abs/2604.06603). *EMNLP 2026 Findings*
-* Jihao Dai, Dingjun Wu, Yuxuan Chen, **Zheni Zeng**†, Yukun Yan†, Zhenghao Liu, Maosong Sun. [NaviRAG: Towards Active Knowledge Navigation for Retrieval-Augmented Generation](https://arxiv.org/abs/2604.12766). *Arxiv Pre-print*
-* Wenbin Zhang, **Zheni Zeng**, Zhiyuan Liu, Wanxiang Che. [ColdChat: Benchmarking Large Language Model Personalization using Limited Real-User Interaction History.](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51716-6). *Frontiers of Computer Science*
-* Zhipeng Xu, Zhenghao Liu, Yukun Yan, Shuo Wang, Shi Yu, **Zheni Zeng**, Chaojun Xiao, Zhiyuan Liu, Ge Yu, Chenyan Xiong. [ThinkNote: Enhancing Knowledge Integration and Utilization of Large Language Models via Constructivist Cognition Modeling](https://aclanthology.org/2026.findings-eacl.12/). *EACL 2026*
+**Assistant Professor**
 
-### 2025
-* **Zheni Zeng**\*, Yuxuan Chen\*, Shi Yu, Yukun Yan, Zhenghao Liu, Shuo Wang, Xu Han, Zhiyuan Liu, Maosong Sun. [KBAlign: Efficient Self Adaptation on Specific Knowledge Bases]([https://openreview.net/forum?id=8eZPbHoEwB](https://aclanthology.org/2025.findings-emnlp.728/)). *EMNLP 2025 Findings*
-* **Zheni Zeng**, Jiayi Chen, Huimin Chen, Yukun Yan, Yuxuan Chen, Zhenghao Liu, Zhiyuan Liu, Maosong Sun. [Persllm: A personified training approach for large language models]([https://arxiv.org/abs/2407.12393](https://aclanthology.org/2025.findings-emnlp.457/)). *EMNLP 2025 Findings*
-* Mingyan Wu, Zhenghao Liu, Yukun Yan, Xinze Li, Shi Yu, **Zheni Zeng**, Yu Gu, Ge Yu. [RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts](https://arxiv.org/abs/2502.17888). *ACL 2025*
-* Shuliang Liu, Xinze Li, Zhenghao Liu, Yukun Yan, Cheng Yang, **Zheni Zeng**, Zhiyuan Liu, Maosong Sun, Ge Yu
-[Judge as a judge: Improving the evaluation of retrieval-augmented generation through the judge-consistency of large language models](https://arxiv.org/abs/2502.18817). *ACL 2025 Findings*
+School of Intelligent Science and Technology, Nanjing University
 
-### 2024
-* Yujia Qin, Shengding Hu, Yankai Lin, Weize Chen, Ning Ding, Ganqu Cui, **Zheni Zeng**, Xuanhe Zhou, Yufei Huang, Chaojun Xiao, Chi Han, Yi Ren Fung, Yusheng Su, Huadong Wang, Cheng Qian, Runchu Tian, Kunlun Zhu, Shihao Liang, Xingyu Shen, Bokai Xu, Zhen Zhang, Yining Ye, Bowen Li, Ziwei Tang, Jing Yi, Yuzhang Zhu, Zhenning Dai, Lan Yan, Xin Cong, Yaxi Lu, Weilin Zhao, Yuxiang Huang, Junxi Yan, Xu Han, Xian Sun, Dahai Li, Jason Phang, Cheng Yang, Tongshuang Wu, Heng Ji, Guoliang Li, Zhiyuan Liu, Maosong Sun. [Tool learning with foundation models](https://dl.acm.org/doi/abs/10.1145/3704435). *ACM Computing Surveys*
-* **Zheni Zeng**, Bangchen Yin, Shipeng Wang, Jiarui Liu, Cheng Yang, Haishen Yao, Xingzhi Sun, Maosong Sun, Guotong Xie, Zhiyuan Liu. 2023. [Interactive Molecular Discovery with Natural Language]([https://arxiv.org/abs/2306.11976](https://academic.oup.com/bioinformatics/article-abstract/40/9/btae534/7747661)). *Bioinformatics*
-* Yilei Han, Haoye Zhang, **Zheni Zeng**, Zhiyuan Liu, Diannan Lu, Zheng Liu. [Descriptor-augmented machine learning for enzyme-chemical interaction predictions](https://www.sciencedirect.com/science/article/pii/S2405805X24000310). *
-Synthetic and Systems Biotechnology*
-* Chenyang Song\*, **Zheni Zeng**\*, Changyao Tian, Kuai Li, Yuan Yao, Suncong Zheng, Zhiyuan Liu, Maosong Sun. [Relation-aware deep neural network enables more efficient biomedical knowledge acquisition from massive literature](https://www.sciencedirect.com/science/article/pii/S2666651024000123). *AI Open*
+My research focuses on **AI for Science and Large Language Models**, with an emphasis on scientific knowledge representation, structure-aware reasoning, and reliable intelligent systems for scientific discovery.
 
-### 2023
-* **Zheni Zeng**\*, Yi-Chen Nie\*, Ning Ding\*, Qian-Jun Ding, Wei-Ting Ye, Cheng Yang, Maosong Sun, E Weinan, Rong Zhu and Zhiyuan Liu. 2023. [Transcription between human-readable synthetic descriptions and machine-executable instructions: an application of the latest pre-training technology](https://pubs.rsc.org/en/content/articlehtml/2023/sc/d3sc02483k). *Chemical Science*
-* **Zheni Zeng**, Zhiyuan Liu, Yankai Lin, Maosong Sun. 2023. [Biomedical Knowledge Representation Learning](https://link.springer.com/chapter/10.1007/978-981-99-1600-9_12). * Representation Learning for Natural Language Processing*
+I am interested in developing intelligent models that can understand scientific knowledge, reason over complex scientific problems, and support the discovery and design of new materials and molecules.
 
+I received my Ph.D. in Engineering from Tsinghua University in 2025, where I worked with THUNLP.
 
-### 2022
-* **Zheni Zeng**\*, Yuan Yao\*, Zhiyuan Liu and Maosong Sun. 2022. [A deep-learning system bridging molecule structure and biomedical text with comprehension comparable to human professionals](https://www.nature.com/articles/s41467-022-28494-3). *Nature Communications*
+**Prospective students:** I welcome e-mail inquiries from motivated students interested in AI for Science and large language models (28 Fall PhD & 27 Fall Master). Please feel free to contact me via email.
 
-### 2021
-* **Zheni Zeng**\*, Chaojun Xiao\*, Yuan Yao, Ruobing Xie, Zhiyuan Liu, Fen Lin, Leyu Lin and Maosong Sun. 2021. [Knowledge Transfer via Pre-training for Recommendation: A Review and Prospect](https://doi.org/10.3389/fdata.2021.602071). *Frontiers Big Data*
+---
 
-* Mengdi Li, Cornelius Weber, Matthias Kerzel, Jae Hee Lee, **Zheni Zeng**, Zhiyuan Liu, Stefan Wermter. 2021. [Robotic Occlusion Reasoning for Efficient Object Existence Prediction](https://ieeexplore.ieee.org/abstract/document/9635947/). *IEEE IROS*
+## Research Interests
 
-* He Huang, **Zheni Zeng**, Danya Yao, Xin Pei and Yi Zhang. 2021. [Spatial-temporal ConvLSTM for vehicle driving intention prediction](https://ieeexplore.ieee.org/abstract/document/9614077/). *Tsinghua Science and Technology*
+<div class="research-grid">
+  <div class="research-card">
+    <h3>AI for Science</h3>
+    Scientific knowledge modeling, molecular intelligence, and AI-driven scientific discovery.
+  </div>
+  <div class="research-card">
+    <h3>Scientific Reasoning</h3>
+    Knowledge-guided reasoning, structured constraints, and reliable scientific problem solving.
+  </div>
+  <div class="research-card">
+    <h3>Large Language Models</h3>
+    Domain adaptation, knowledge-enhanced generation, retrieval-augmented generation, and AI agents.
+  </div>
+</div>
 
-### 2020
+---
 
-* He Huang, **Zheni Zeng**, Yifan Shangguan, Danya Yao and Jiangling Du. 2020. [A Framework for Driving Intention Estimation in Real-World Scenarios](https://ascelibrary.org/doi/abs/10.1061/9780784482933.374). *CICTP 2020*
+## Honors & Awards
 
-* Yanru Huang, Feiyu Zhu, **Zheni Zeng**, Xi Qiu, Yuan Shen and Jianan Wu. 2020. [SQE: a Self Quality Evaluation Metric for Parameters Optimization in Multi-Object Tracking](https://openaccess.thecvf.com/content_CVPR_2020/html/Huang_SQE_a_Self_Quality_Evaluation_Metric_for_Parameters_Optimization_in_CVPR_2020_paper.html). *CVPR 2020*
+<div class="award-feature">
+  <div class="award-year">2025</div>
+  <div>
+    <h3>Second Prize, Natural Science</h3>
+    Ministry of Education Award for Outstanding Scientific Research Achievements
+    <p>Team ranking: 3/15</p>
+  </div>
+</div>
 
+- 2025 · Outstanding Graduate, Department of Computer Science, Tsinghua University
+- 2024 · Outstanding Paper Award, Tsinghua Science and Technology
+- 2020 · Outstanding Graduate of Beijing
+- 2020 · Outstanding Graduate of Tsinghua University
+- 2017 · National Scholarship
 
+---
 
-\* indicates equal contribution.
+## Selected Publications
 
-## Social Service
-- Instructor:
-  - Fundamentals of C Programming, 2025-2026.
+See <a href="/publications/">all publications →</a>
 
-- TA: 
-  - Natural Language Processing, 2021-2025.
-  - Writing and Communication - Artificial Intelligence, 2020-2024.
-  - [Large Model Open Class (OpenBMB x THUNLP)](https://www.bilibili.com/video/BV1pf421z757/?vd_source=342c67908621137988e48dd89f1a3cd4), 2022-2024.
+<div class="publication-card">
+  <div class="pub-tag">Nature Communications · 2022</div>
+  <h3><a href="https://www.nature.com/articles/s41467-022-28494-3">A deep-learning system bridging molecule structure and biomedical text with comprehension comparable to human professionals</a></h3>
+  Zheni Zeng*, Yuan Yao*, Zhiyuan Liu, Maosong Sun.
+  <p>Bridging molecular structures and biomedical text through unified pretraining.</p>
+</div>
 
-## Awards
-- Second Prize for Natural Science, Ministry of Education Award for Outstanding Achievements. 2025.
+<div class="publication-card">
+  <div class="pub-tag">Chemical Science · 2023</div>
+  <h3><a href="https://pubs.rsc.org/en/content/articlehtml/2023/sc/d3sc02483k">Transcription between human-readable synthetic descriptions and machine-executable instructions</a></h3>
+  Zheni Zeng*, Yi-Chen Nie*, Ning Ding*, et al.
+  <p>Connecting natural-language descriptions with executable chemical synthesis instructions.</p>
+</div>
 
-### PhD
-- Outstanding graduates of Department of Computer Science. 2025.
-- Outstanding Paper Award of Tsinghua Science and Technology. 2024.
+<div class="publication-card">
+  <div class="pub-tag">Bioinformatics · 2024</div>
+  <h3><a href="https://academic.oup.com/bioinformatics/article/40/9/btae534/7747661">Interactive Molecular Discovery with Natural Language</a></h3>
+  Zheni Zeng, Bangchen Yin, et al.
+  <p>Natural-language interaction for molecular discovery.</p>
+</div>
 
-### Bachelor
-- Outstanding graduates of Beijing. 2020.
-- Outstanding graduates of Tsinghua. 2020.
-- Excellent member of C.Y.L China in Tsinghua. 2019.
-- Person of the year in Department of Automation, Tsinghua. 2018.
-- Excellent student leader of Tsinghua. 2017
-- National Scholarship in 2017.
-- Comprehensive Excellence Award in 2016-2017 , 2017-2018, 2018-2019.
+<div class="publication-card">
+  <div class="pub-tag">ACM Computing Surveys · 2024</div>
+  <h3><a href="https://dl.acm.org/doi/10.1145/3704435">Tool Learning with Foundation Models</a></h3>
+  Yujia Qin, Shengding Hu, et al., including Zheni Zeng.
+  <p>A comprehensive survey of tool learning with foundation models.</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">EMNLP Findings · 2025</div>
+  <h3><a href="https://aclanthology.org/2025.findings-emnlp.728/">KBAlign: Efficient Self Adaptation on Specific Knowledge Bases</a></h3>
+  Zheni Zeng*, Yuxuan Chen*, et al.
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">2026 · Preprint</div>
+  <h3><a href="https://arxiv.org/abs/2605.22287">SciCore-Mol: Augmenting Large Language Models with Pluggable Molecular Cognition Modules</a></h3>
+  Yuxuan Chen, Changwei Lv, et al., including Zheni Zeng.
+  <p>Structure-aware molecular cognition modules for large language models.</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">EMNLP Findings · 2026</div>
+  <h3><a href="https://arxiv.org/abs/2604.06603">Scientific Knowledge-driven Decoding Constraints Improving the Reliability of LLMs</a></h3>
+  Maotian Ma*, Zheni Zeng*†, et al.
+  <p>Injecting scientific knowledge into decoding to improve generation reliability.</p>
+</div>
+
+---
+
+## Teaching
+
+**Instructor**
+
+- Fundamentals of C Programming, 2025–2026
+
+**Teaching Assistant**
+
+- Natural Language Processing, 2021–2025
+- Writing and Communication – Artificial Intelligence, 2020–2024
+- Large Model Open Class (OpenBMB × THUNLP), 2022–2024
+
+---
+
+## Contact
+
+Email: [zengzn@nju.edu.cn](mailto:zengzn@nju.edu.cn)
+
+[Google Scholar](https://scholar.google.com/citations?user=CM3VSeQAAAAJ&hl=en) · [GitHub](https://github.com/Ellenzzn)
+
+</div>
+
+<div id="content-zh" class="lang-content" style="display:none;">
+
+# 曾哲妮
+
+**南京大学智能科学与技术学院 助理教授**
+
+研究方向包括科学人工智能（AI for Science）与大语言模型，重点关注科学知识建模、结构感知推理，以及面向科学发现的可靠智能系统。
+
+致力于发展能够理解科学知识、解决复杂科学问题，并支持新材料与分子发现和设计的智能模型。
+
+2025年于清华大学计算机科学与技术系获得工学博士学位，博士期间在 THUNLP 开展研究。
+
+**招生信息：** 欢迎对科学人工智能、大语言模型及其科学应用感兴趣的同学邮件联系交流。（28级博士生&27级硕士生）
+
+---
+
+## 研究方向
+
+<div class="research-grid">
+  <div class="research-card">
+    <h3>科学人工智能</h3>
+    科学知识建模、分子智能与人工智能驱动的科学发现。
+  </div>
+  <div class="research-card">
+    <h3>科学推理</h3>
+    知识引导推理、结构化约束与可靠科学问题求解。
+  </div>
+  <div class="research-card">
+    <h3>大语言模型</h3>
+    领域适配、知识增强生成、检索增强生成与智能体。
+  </div>
+</div>
+
+---
+
+## 荣誉奖励
+
+<div class="award-feature">
+  <div class="award-year">2025</div>
+  <div>
+    <h3>教育部自然科学二等奖</h3>
+    教育部高等学校科学研究优秀成果奖（自然科学）
+    <p>团队排名：3/15</p>
+  </div>
+</div>
+
+- 2025 · 清华大学计算机系优秀毕业生
+- 2024 · 《清华大学学报》优秀论文奖
+- 2020 · 北京市优秀毕业生
+- 2020 · 清华大学优秀毕业生
+- 2017 · 国家奖学金
+
+---
+
+## 代表性论文
+
+更多论文请见 <a href="/publications/">完整论文列表 →</a>
+
+<div class="publication-card">
+  <div class="pub-tag">Nature Communications · 2022</div>
+  <h3><a href="https://www.nature.com/articles/s41467-022-28494-3">A deep-learning system bridging molecule structure and biomedical text with comprehension comparable to human professionals</a></h3>
+  Zheni Zeng*, Yuan Yao*, Zhiyuan Liu, Maosong Sun.
+  <p>构建连接分子结构与生物医学文本的统一预训练模型。</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">Chemical Science · 2023</div>
+  <h3><a href="https://pubs.rsc.org/en/content/articlehtml/2023/sc/d3sc02483k">Transcription between human-readable synthetic descriptions and machine-executable instructions</a></h3>
+  Zheni Zeng*, Yi-Chen Nie*, Ning Ding*, et al.
+  <p>探索人类可读的合成描述与机器可执行指令之间的转换。</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">Bioinformatics · 2024</div>
+  <h3><a href="https://academic.oup.com/bioinformatics/article/40/9/btae534/7747661">Interactive Molecular Discovery with Natural Language</a></h3>
+  Zheni Zeng, Bangchen Yin, et al.
+  <p>通过自然语言交互支持分子发现。</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">ACM Computing Surveys · 2024</div>
+  <h3><a href="https://dl.acm.org/doi/10.1145/3704435">Tool Learning with Foundation Models</a></h3>
+  Yujia Qin, Shengding Hu, et al., including Zheni Zeng.
+  <p>系统综述基础模型的工具学习研究。</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">EMNLP Findings · 2025</div>
+  <h3><a href="https://aclanthology.org/2025.findings-emnlp.728/">KBAlign: Efficient Self Adaptation on Specific Knowledge Bases</a></h3>
+  Zheni Zeng*, Yuxuan Chen*, et al.
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">2026 · 预印本</div>
+  <h3><a href="https://arxiv.org/abs/2605.22287">SciCore-Mol: Augmenting Large Language Models with Pluggable Molecular Cognition Modules</a></h3>
+  Yuxuan Chen, Changwei Lv, et al., including Zheni Zeng.
+  <p>面向大语言模型的结构感知分子认知模块。</p>
+</div>
+
+<div class="publication-card">
+  <div class="pub-tag">EMNLP Findings · 2026</div>
+  <h3><a href="https://arxiv.org/abs/2604.06603">Scientific Knowledge-driven Decoding Constraints Improving the Reliability of LLMs</a></h3>
+  Maotian Ma*, Zheni Zeng*†, et al.
+  <p>通过科学知识约束提升大语言模型生成的可靠性。</p>
+</div>
+
+---
+
+## 教学经历
+
+**主讲教师**
+
+- C语言程序设计入门，2025–2026
+
+**助教**
+
+- 自然语言处理，2021–2025
+- 写作与沟通——人工智能，2020–2024
+- 大模型公开课（OpenBMB × THUNLP），2022–2024
+
+---
+
+## 联系方式
+
+邮箱：[zengzn@nju.edu.cn](mailto:zengzn@nju.edu.cn)
+
+[Google Scholar](https://scholar.google.com/citations?user=CM3VSeQAAAAJ&hl=zh-CN) · [GitHub](https://github.com/Ellenzzn)
+
+</div>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.lang-content').forEach(function(el) {
+    el.style.display = 'none';
+  });
+  document.querySelectorAll('.lang-btn').forEach(function(el) {
+    el.classList.remove('active');
+  });
+  document.getElementById('content-' + lang).style.display = 'block';
+  document.querySelectorAll('.lang-btn').forEach(function(el) {
+    if (el.textContent.trim() === (lang === 'en' ? 'English' : '中文')) {
+      el.classList.add('active');
+    }
+  });
+  try { localStorage.setItem('preferred-language', lang); } catch(e) {}
+}
+document.addEventListener('DOMContentLoaded', function() {
+  try {
+    var lang = localStorage.getItem('preferred-language');
+    if (lang === 'zh') switchLang('zh');
+  } catch(e) {}
+});
+</script>
+
 
