@@ -1,0 +1,88 @@
+
+{% assign paper = include.post %}
+{% assign teaser = paper.header.teaser %}
+
+<article class="publication-card">
+
+  {% if teaser %}
+    <div class="publication-card__image">
+      {% if teaser contains "://" %}
+        <img src="{{ teaser | escape }}"
+             alt="{{ paper.title | escape }}"
+             loading="lazy">
+      {% else %}
+        <img src="{{ teaser | relative_url }}"
+             alt="{{ paper.title | escape }}"
+             loading="lazy">
+      {% endif %}
+    </div>
+  {% endif %}
+
+  <div class="publication-card__content">
+
+    {% if paper.venue %}
+      <div class="pub-tag">
+        {{ paper.venue }}
+        {% if paper.date %}
+          · {{ paper.date | date: "%Y" }}
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <h2 class="publication-card__title">
+      {% if paper.paperurl %}
+        <a href="{% if paper.paperurl contains '://' %}{{ paper.paperurl | escape }}{% else %}{{ paper.paperurl | relative_url }}{% endif %}"
+           target="_blank" rel="noopener">
+          {{ paper.title }}
+        </a>
+      {% else %}
+        {{ paper.title }}
+      {% endif %}
+    </h2>
+
+    {% if paper.authors %}
+      <div class="publication-card__authors">
+        {{ paper.authors }}
+      </div>
+    {% endif %}
+
+    {% if paper.excerpt %}
+      <div class="publication-card__abstract">
+        {{ paper.excerpt | markdownify }}
+      </div>
+    {% endif %}
+
+    <div class="publication-card__links">
+
+      {% if paper.paperurl %}
+        <a href="{% if paper.paperurl contains '://' %}{{ paper.paperurl | escape }}{% else %}{{ paper.paperurl | relative_url }}{% endif %}"
+           target="_blank" rel="noopener">
+          Paper ↗
+        </a>
+      {% endif %}
+
+      {% if paper.codeurl %}
+        <a href="{{ paper.codeurl | escape }}"
+           target="_blank" rel="noopener">
+          Code ↗
+        </a>
+      {% endif %}
+
+      {% if paper.projecturl %}
+        <a href="{{ paper.projecturl | escape }}"
+           target="_blank" rel="noopener">
+          Project ↗
+        </a>
+      {% endif %}
+
+      {% if paper.slidesurl %}
+        <a href="{{ paper.slidesurl | escape }}"
+           target="_blank" rel="noopener">
+          Slides ↗
+        </a>
+      {% endif %}
+
+    </div>
+
+  </div>
+</article>
