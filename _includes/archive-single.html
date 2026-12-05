@@ -1,120 +1,67 @@
 
-{% comment %}
-  Publication / archive item renderer.
-  Supports:
-  - post.header.teaser
-  - post.teaser
-  - post.image
-  - local images under /images/
-  - external image URLs
-{% endcomment %}
-
-{% assign teaser = post.header.teaser | default: post.teaser | default: post.image %}
+{% assign teaser = post.header.teaser | default: post.teaser | default: site.teaser %}
 
 {% if teaser %}
   {% if teaser contains "://" %}
     {% assign teaser_url = teaser %}
   {% else %}
-    {% assign teaser_path = teaser | remove_first: "/" %}
-    {% unless teaser_path contains "/" %}
-      {% assign teaser_path = teaser_path | prepend: "images/" %}
-    {% endunless %}
-    {% assign teaser_url = teaser_path | prepend: "/" | relative_url %}
+    {% assign teaser_url = teaser | relative_url %}
   {% endif %}
 {% endif %}
 
 {% assign item_url = post.url | relative_url %}
 
-{% if post.title %}
-  {% assign item_title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% endif %}
-
-<div class="publication-item">
+<div class="{{ include.type | default: 'list' }}__item">
   <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
 
     {% if teaser %}
-      <div class="publication-item__image">
-        <a href="{{ item_url }}" aria-label="View {{ post.title | escape }}">
-          <img
-            src="{{ teaser_url }}"
-            alt="{{ post.title | escape }}"
-            loading="lazy"
-            decoding="async">
-        </a>
+      <div class="archive__item-teaser">
+        <img
+          src="{{ teaser_url }}"
+          alt="{{ post.title | escape }}"
+          loading="lazy"
+        >
       </div>
     {% endif %}
 
-    <div class="publication-item__content">
-
-      <h2 class="archive__item-title" itemprop="headline">
-        {% if post.link %}
-          <a href="{{ post.link }}" target="_blank" rel="noopener">
-            {{ item_title }}
-          </a>
-        {% else %}
-          <a href="{{ item_url }}">
-            {{ item_title }}
-          </a>
-        {% endif %}
-      </h2>
-
-      {% if post.date or post.venue %}
-        <p class="publication-item__meta">
-          {% if post.venue %}
-            <em>{{ post.venue }}</em>
-          {% endif %}
-          {% if post.venue and post.date %} · {% endif %}
-          {% if post.date %}
-            {{ post.date | date: "%Y" }}
-          {% endif %}
-        </p>
+    <h2 class="archive__item-title" itemprop="headline">
+      {% if post.link %}
+        <a href="{{ post.link }}" target="_blank" rel="noopener">
+          {{ post.title | escape }}
+        </a>
+      {% else %}
+        <a href="{{ item_url }}" rel="permalink">
+          {{ post.title | escape }}
+        </a>
       {% endif %}
+    </h2>
 
-      {% if post.excerpt %}
-        <div class="publication-item__excerpt" itemprop="description">
-          {{ post.excerpt | markdownify }}
-        </div>
-      {% endif %}
+    {% if post.venue %}
+      <p class="publication-venue">
+        {{ post.venue }}
+        {% if post.date %} · {{ post.date | date: "%Y" }}{% endif %}
+      </p>
+    {% endif %}
 
-      {% if post.citation %}
-        <div class="publication-item__citation">
-          {{ post.citation }}
-        </div>
-      {% endif %}
-
-      <div class="publication-item__links">
-
-        {% if post.paperurl %}
-          {% assign paper_url = post.paperurl %}
-          {% unless paper_url contains "://" %}
-            {% assign paper_path = paper_url | remove_first: "/" %}
-            {% assign paper_url = paper_path | prepend: "/" | relative_url %}
-          {% endunless %}
-          <a href="{{ paper_url }}" target="_blank" rel="noopener">
-            PDF
-          </a>
-        {% endif %}
-
-        {% if post.link %}
-          <a href="{{ post.link }}" target="_blank" rel="noopener">
-            Project / Publisher
-          </a>
-        {% endif %}
-
-        {% if post.codeurl %}
-          <a href="{{ post.codeurl }}" target="_blank" rel="noopener">
-            Code
-          </a>
-        {% endif %}
-
-        {% if post.doi %}
-          <a href="https://doi.org/{{ post.doi }}" target="_blank" rel="noopener">
-            DOI
-          </a>
-        {% endif %}
-
+    {% if post.excerpt %}
+      <div class="archive__item-excerpt" itemprop="description">
+        {{ post.excerpt | markdownify }}
       </div>
+    {% endif %}
 
-    </div>
+    {% if post.citation %}
+      <div class="archive__item-citation">
+        {{ post.citation }}
+      </div>
+    {% endif %}
+
+    {% if post.paperurl %}
+      <p class="archive__item-links">
+        <a href="{{ post.paperurl }}" target="_blank" rel="noopener">
+          Paper / PDF ↗
+        </a>
+      </p>
+    {% endif %}
+
   </article>
 </div>
