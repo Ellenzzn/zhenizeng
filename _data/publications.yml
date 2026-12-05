@@ -1,0 +1,138 @@
+
+- year: 2026
+  title: "SciCore-Omics: a tri-modal foundation model unifying histology, spatial transcriptomics and language for spatial biology"
+  authors: "Xinyu Xiao, Yunfei Li, Zheni Zeng, Yukun Yan, Zhiyuan Liu, Zhenghao Liu, Yujia Xiang, Zhenbang Ye, Jianming Ying, Yang Li, Linhai Xie, Fuchu He"
+  venue: "bioRxiv Preprint"
+  url: "https://www.biorxiv.org/content/10.64898/2026.05.30.728937v2.abstract"
+
+- year: 2026
+  title: "SciCore-Mol: Augmenting Large Language Models with Pluggable Molecular Cognition Modules"
+  authors: "Yuxuan Chen, Changwei Lv, Yunduo Xiao, Zhongjing Du, Daquan Zhou, Yukun Yan, Zheni Zeng, Zhiyuan Liu"
+  venue: "arXiv Preprint"
+  url: "https://arxiv.org/abs/2605.22287"
+
+- year: 2026
+  title: "DrugR: Optimizing Molecular Drugs through LLM-based Explicit Reasoning"
+  authors: "Haoran Liu, Zheni Zeng, Yukun Yan, Yuxuan Chen, Yunduo Xiao"
+  venue: "arXiv Preprint"
+  url: "https://arxiv.org/abs/2602.08213"
+
+- year: 2026
+  title: "Scientific Knowledge-driven Decoding Constraints Improving the Reliability of LLMs"
+  authors: "Maotian Ma, Zheni Zeng, Zhenghao Liu, Yukun Yan"
+  venue: "EMNLP 2026 Findings"
+  url: "https://arxiv.org/abs/2604.06603"
+
+- year: 2026
+  title: "NaviRAG: Towards Active Knowledge Navigation for Retrieval-Augmented Generation"
+  authors: "Jihao Dai, Dingjun Wu, Yuxuan Chen, Zheni Zeng, Yukun Yan, Zhenghao Liu, Maosong Sun"
+  venue: "arXiv Preprint"
+  url: "https://arxiv.org/abs/2604.12766"
+
+- year: 2026
+  title: "ColdChat: Benchmarking Large Language Model Personalization using Limited Real-User Interaction History"
+  authors: "Wenbin Zhang, Zheni Zeng, Zhiyuan Liu, Wanxiang Che"
+  venue: "Frontiers of Computer Science"
+  url: "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51716-6"
+
+- year: 2026
+  title: "ThinkNote: Enhancing Knowledge Integration and Utilization of Large Language Models via Constructivist Cognition Modeling"
+  authors: "Zhipeng Xu, Zhenghao Liu, Yukun Yan, Shuo Wang, Shi Yu, Zheni Zeng, Chaojun Xiao, Zhiyuan Liu, Ge Yu, Chenyan Xiong"
+  venue: "EACL 2026"
+  url: "https://aclanthology.org/2026.findings-eacl.12/"
+
+- year: 2025
+  title: "KBAlign: Efficient Self Adaptation on Specific Knowledge Bases"
+  authors: "Zheni Zeng, Yuxuan Chen, Shi Yu, Yukun Yan, Zhenghao Liu, Shuo Wang, Xu Han, Zhiyuan Liu, Maosong Sun"
+  venue: "EMNLP 2025 Findings"
+  url: "https://aclanthology.org/2025.findings-emnlp.728/"
+
+- year: 2025
+  title: "PersLLM: A Personified Training Approach for Large Language Models"
+  authors: "Zheni Zeng, Jiayi Chen, Huimin Chen, Yukun Yan, Yuxuan Chen, Zhenghao Liu, Zhiyuan Liu, Maosong Sun"
+  venue: "EMNLP 2025 Findings"
+  url: "https://aclanthology.org/2025.findings-emnlp.457/"
+
+- year: 2025
+  title: "RankCoT: Refining Knowledge for Retrieval-Augmented Generation through Ranking Chain-of-Thoughts"
+  authors: "Mingyan Wu, Zhenghao Liu, Yukun Yan, Xinze Li, Shi Yu, Zheni Zeng, Yu Gu, Ge Yu"
+  venue: "ACL 2025"
+  url: "https://arxiv.org/abs/2502.17888"
+
+- year: 2025
+  title: "Judge as a Judge: Improving the Evaluation of Retrieval-Augmented Generation through the Judge-Consistency of Large Language Models"
+  authors: "Shuliang Liu, Xinze Li, Zhenghao Liu, Yukun Yan, Cheng Yang, Zheni Zeng, Zhiyuan Liu, Maosong Sun, Ge Yu"
+  venue: "ACL 2025 Findings"
+  url: "https://arxiv.org/abs/2502.18817"
+
+- year: 2024
+  title: "Tool Learning with Foundation Models"
+  authors: "Yujia Qin, Shengding Hu, Yankai Lin, Weize Chen, Ning Ding, Ganqu Cui, Zheni Zeng, et al."
+  venue: "ACM Computing Surveys"
+  url: "https://dl.acm.org/doi/abs/10.1145/3704435"
+
+- year: 2024
+  title: "Interactive Molecular Discovery with Natural Language"
+  authors: "Zheni Zeng, Bangchen Yin, Shipeng Wang, Jiarui Liu, Cheng Yang, Haishen Yao, Xingzhi Sun, Maosong Sun, Guotong Xie, Zhiyuan Liu"
+  venue: "Bioinformatics"
+  url: "https://academic.oup.com/bioinformatics/article/40/9/btae534/7747661"
+
+- year: 2024
+  title: "Descriptor-augmented Machine Learning for Enzyme-Chemical Interaction Predictions"
+  authors: "Yilei Han, Haoye Zhang, Zheni Zeng, Zhiyuan Liu, Diannan Lu, Zheng Liu"
+  venue: "Synthetic and Systems Biotechnology"
+  url: "https://www.sciencedirect.com/science/article/pii/S2405805X24000310"
+
+- year: 2024
+  title: "Relation-aware Deep Neural Network Enables More Efficient Biomedical Knowledge Acquisition from Massive Literature"
+  authors: "Chenyang Song, Zheni Zeng, Changyao Tian, Kuai Li, Yuan Yao, Suncong Zheng, Zhiyuan Liu, Maosong Sun"
+  venue: "AI Open"
+  url: "https://www.sciencedirect.com/science/article/pii/S2666651024000123"
+
+- year: 2023
+  title: "Transcription between Human-readable Synthetic Descriptions and Machine-executable Instructions: An Application of the Latest Pre-training Technology"
+  authors: "Zheni Zeng, Yi-Chen Nie, Ning Ding, Qian-Jun Ding, Wei-Ting Ye, Cheng Yang, Maosong Sun, E Weinan, Rong Zhu, Zhiyuan Liu"
+  venue: "Chemical Science"
+  url: "https://pubs.rsc.org/en/content/articlehtml/2023/sc/d3sc02483k"
+
+- year: 2023
+  title: "Biomedical Knowledge Representation Learning"
+  authors: "Zheni Zeng, Zhiyuan Liu, Yankai Lin, Maosong Sun"
+  venue: "Representation Learning for Natural Language Processing"
+  url: "https://link.springer.com/chapter/10.1007/978-981-99-1600-9_12"
+
+- year: 2022
+  title: "A Deep-learning System Bridging Molecule Structure and Biomedical Text with Comprehension Comparable to Human Professionals"
+  authors: "Zheni Zeng, Yuan Yao, Zhiyuan Liu, Maosong Sun"
+  venue: "Nature Communications"
+  url: "https://www.nature.com/articles/s41467-022-28494-3"
+
+- year: 2021
+  title: "Knowledge Transfer via Pre-training for Recommendation: A Review and Prospect"
+  authors: "Zheni Zeng, Chaojun Xiao, Yuan Yao, Ruobing Xie, Zhiyuan Liu, Fen Lin, Leyu Lin, Maosong Sun"
+  venue: "Frontiers in Big Data"
+  url: "https://doi.org/10.3389/fdata.2021.602071"
+
+- year: 2021
+  title: "Robotic Occlusion Reasoning for Efficient Object Existence Prediction"
+  authors: "Mengdi Li, Cornelius Weber, Matthias Kerzel, Jae Hee Lee, Zheni Zeng, Zhiyuan Liu, Stefan Wermter"
+  venue: "IEEE IROS"
+  url: "https://ieeexplore.ieee.org/abstract/document/9635947/"
+
+- year: 2021
+  title: "Spatial-temporal ConvLSTM for Vehicle Driving Intention Prediction"
+  authors: "He Huang, Zheni Zeng, Danya Yao, Xin Pei, Yi Zhang"
+  venue: "Tsinghua Science and Technology"
+  url: "https://ieeexplore.ieee.org/abstract/document/9614077/"
+
+- year: 2020
+  title: "A Framework for Driving Intention Estimation in Real-World Scenarios"
+  authors: "He Huang, Zheni Zeng, Yifan Shangguan, Danya Yao, Jiangling Du"
+  venue: "CICTP 2020"
+  url: "https://ascelibrary.org/doi/abs/10.1061/9780784482933.374"
+
+- year: 2020
+  title: "SQE: A Self Quality Evaluation Metric for Parameters Optimization in Multi-Object Tracking"
+  authors: "Yanru Huang, Feiyu Zhu, Zheni Zeng, Xi Qiu, Yuan Shen, Jianan Wu"
+  venue: "CVPR 2020"
+  url: "https://openaccess.thecvf.com/content_CVPR_2020/html/Huang_SQE_a_Self_Quality_Evaluation_Metric_for_Parameters_Optimization_in_Multi-Object_Tracking_CVPR_2020_paper.html"
